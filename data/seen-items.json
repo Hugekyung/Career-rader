@@ -1,6 +1,102 @@
 {
   "seenArticles": [
     {
+      "url": "https://devday.kr/article/acorn-computers-co-founder-chris-curry-dies-at-80",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/littlewick-pixel-town-simulation-rendering",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/home-assistant-2026-12-2-critical-security-update",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/cat-petting-simulator-developer-reactions",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/openai-extended-riemann-hypothesis-lean-verification",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/13-year-old-developer-builds-first-cpp-app",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/ikea-air-monitor-i2c-bus-hacking",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/ai-uncovers-image-reuse-in-alzheimers-research",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/mediatek-wifi-driver-security-vulnerabilities-wpa2-wpa3-bypass",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/tabletop-beamer-projection-mapping-for-board-games",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/github-copilot-decision-models-preview",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/ai-contributes-to-math-conjecture-proofs-controversy",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/egron-opensource-macos-firewall-little-snitch-alternative",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/wordpress-plugin-developer-journey-beeladybug-launch",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/trace-act-ai-regulation-open-source-impact",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/dev-badges-css-python-voting",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/apple-store-consent-subscription-controversy",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/p2p-internet-building-technical-challenges-and-social-implications",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/react-19-use-suspense-fetch-requests",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/developer-actions-for-accessibility-improvement",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/zellij-rex-terminal-debate-open-source-vs-vc",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/gpt-6-3-astra-github-copilot-release",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/learn-from-hackathon-winners",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://devday.kr/article/code-visualization-tools-developer-productivity",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
       "url": "https://devday.kr/article/crush-v1-0-release-community-reaction",
       "seenAt": "2026-12-12T15:59:25.595Z"
     },
@@ -18455,129 +18551,29 @@
     {
       "url": "https://devday.kr/article/goldfish-ai-knows-your-work-replies-like-you",
       "seenAt": "2026-06-17T06:40:30.441Z"
-    },
-    {
-      "url": "https://devday.kr/article/gws-cli-claude-code-ai-agent-productivity",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/eightpercent-modernizes-ec2-to-ecs-fargate-with-kiro-cli",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/banned-book-library-wifi-smart-light-bulb-hack",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/salesforce-acquires-fin-ai-customer-support",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/yeogi-eotte-buddy-program-onboarding",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/designer-creates-app-with-ai-swiftui",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://toss.tech/article/deadend",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/toss-user-segmentation-tues-v2-analysis",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://toss.tech/article/tues",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/ssg-com-web-accessibility-improvement-journey",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/fox-roku-acquisition-tech-community-reaction",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/40s-non-developer-ai-coding-journey",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/homelab-ai-dev-platform-opencode-gitops",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/linkedin-job-offer-backdoor-attack-analysis",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/copilot-usage-metrics-include-active-users",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/hetzner-price-adjustment-ai-boom-community-reaction",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/freebsd-15-laptop-installation-optimization-guide",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/tinywind-game-analysis-wind-physics-feedback",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/chrome-extension-ai-intentional-use",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/trmnl-plugin-storygraph-cloudflare-bypass",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/typst-0-15-release-highlights",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/sloan-bot-flagging-ai-content-policy",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/iroh-1-0-key-based-p2p-networking",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/flutter-q2-survey-reminder",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/letters-to-tomorrow-june-solstice-game-dev",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/crankgpt-manual-power-ai-discussion",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/panda-probe-cloud-managed-agent-engineering",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/autoedit-claude-ai-video-editor-premiere-pro",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/google-alabama-data-center-investment-community-support",
-      "seenAt": "2026-06-16T07:03:58.346Z"
-    },
-    {
-      "url": "https://devday.kr/article/cpp20-ray-tracer-from-scratch-luz",
-      "seenAt": "2026-06-16T07:03:58.346Z"
     }
   ],
   "seenJobs": [
+    {
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50527886?traceId=695ea5e749db77bb9e81dcde457e7e07",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50530930?traceId=695ea5e749db77bb9e81dcde457e7e07",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50522910?traceId=695ea5e749db77bb9e81dcde457e7e07",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520130?traceId=695ea5e749db77bb9e81dcde457e7e07",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
+    {
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518019?traceId=695ea5e749db77bb9e81dcde457e7e07",
+      "seenAt": "2026-12-13T14:55:12.755Z"
+    },
     {
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50527886?traceId=04f516b1e50e7c921ff336ca97a547d2",
       "seenAt": "2026-12-12T15:59:25.595Z"
@@ -20653,63 +20649,7 @@
     {
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55032940",
       "seenAt": "2026-09-15T06:34:52.631Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55024346",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55028742",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49983761",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49971440",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49986695",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49986015",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49983343",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49983322",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55028618",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55026576",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55026318",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55025640",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55023968",
-      "seenAt": "2026-09-14T06:52:47.332Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55023485",
-      "seenAt": "2026-09-14T06:52:47.332Z"
     }
   ],
-  "updatedAt": "2026-12-12T15:59:25.595Z"
+  "updatedAt": "2026-12-13T14:55:12.755Z"
 }
