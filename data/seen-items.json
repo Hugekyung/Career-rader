@@ -1,6 +1,26 @@
 {
   "seenArticles": [
     {
+      "url": "https://toss.tech/article/paper-zero-2",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://devday.kr/article/huggingnews-hugging-face-naming-confusion-mistral-models",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://devday.kr/article/virtualbox-developers-consider-fork-amid-layoffs",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://devday.kr/article/embeddinggemma-biomedicine-multimodal-ai-model",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://devday.kr/article/aws-backup-hands-on-reinvent-2026-review",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
       "url": "https://toss.tech/article/paper-zero-1",
       "seenAt": "2026-12-18T07:03:12.611Z"
     },
@@ -18247,6 +18267,30 @@
   ],
   "seenJobs": [
     {
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50567768?traceId=a0feb563216d92533056f8d057f360ed",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50556826?traceId=a0feb563216d92533056f8d057f360ed",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55884686",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55884525",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881467",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881109",
+      "seenAt": "2026-12-19T06:50:48.732Z"
+    },
+    {
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55876731",
       "seenAt": "2026-12-18T07:03:12.611Z"
     },
@@ -20285,27 +20329,7 @@
     {
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55084540",
       "seenAt": "2026-09-21T06:56:17.603Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55083833",
-      "seenAt": "2026-09-20T06:49:22.320Z"
-    },
-    {
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50023370",
-      "seenAt": "2026-09-20T06:49:22.320Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55083968",
-      "seenAt": "2026-09-20T06:49:22.320Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55077368",
-      "seenAt": "2026-09-20T06:49:22.320Z"
-    },
-    {
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55075779",
-      "seenAt": "2026-09-20T06:49:22.320Z"
     }
   ],
-  "updatedAt": "2026-12-18T07:03:12.611Z"
+  "updatedAt": "2026-12-19T06:50:48.732Z"
 }
